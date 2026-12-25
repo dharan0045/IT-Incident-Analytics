@@ -1,0 +1,10 @@
+.venv/
+.env
+.vscode/
+__pycache__/
+*.pyc
+*.pkl
+*.joblib
+data/raw/
+data/processed/
+*.pbix
